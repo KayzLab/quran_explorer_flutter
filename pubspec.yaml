@@ -1,0 +1,21 @@
+name: quran_explorer_flutter
+description: A Flutter port of the Quran Explorer app (surah list, details, playlists, audio).
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  http: ^1.2.2
+  just_audio: ^0.9.39
+  provider: ^6.1.2
+  url_launcher: ^6.3.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/

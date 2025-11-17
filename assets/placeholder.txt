@@ -1,0 +1,1 @@
+Assets go here (e.g., icons, local JSON, etc.).
